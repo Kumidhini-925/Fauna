@@ -1,4 +1,4 @@
-('C:\\Kumidhini\\EL_arenero\\build\\game_main\\PYZ-00.pyz',
+('C:\\Kumidhini\\fauna\\build\\game_main\\PYZ-00.pyz',
  [('__future__',
    'C:\\Program Files\\Python312\\Lib\\__future__.py',
    'PYMODULE'),
